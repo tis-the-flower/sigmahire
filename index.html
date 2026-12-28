@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sigma Hire LLC connects ambitious businesses with exceptional technology talent.">
+  <title>Sigma Hire LLC | Technology Talent, Precisely Matched</title>
+  <style>
+    :root {
+      --navy: #101a2e;
+      --navy-2: #172640;
+      --blue: #4778f5;
+      --cyan: #65d4e8;
+      --ink: #18243a;
+      --muted: #66738a;
+      --pale: #f4f7fc;
+      --line: #e5eaf2;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); background: white; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1140px, calc(100% - 48px)); margin: auto; }
+    header { position: absolute; inset: 0 0 auto; z-index: 5; color: white; }
+    .nav { height: 88px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 800; letter-spacing: -.5px; }
+    .brand-mark { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.35); border-radius: 11px; display: grid; place-items: center; color: var(--cyan); font-size: 20px; font-weight: 900; }
+    .nav-links { display: flex; align-items: center; gap: 34px; font-size: 13px; color: #dce5f4; }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-cta { padding: 12px 18px; border: 1px solid rgba(255,255,255,.45); border-radius: 7px; color: white !important; }
+    .hero { min-height: 700px; display: flex; align-items: center; position: relative; overflow: hidden; color: white; background: radial-gradient(ellipse at 80% 38%, rgba(71,120,245,.28), transparent 35%), linear-gradient(115deg, #0d172a 0%, #14233e 62%, #102b48 100%); }
+    .hero:before { content:""; position:absolute; width:650px; height:650px; border:1px solid rgba(101,212,232,.12); border-radius:50%; right:-140px; top:80px; box-shadow: 0 0 0 55px rgba(101,212,232,.025), 0 0 0 110px rgba(101,212,232,.02); }
+    .hero:after { content:""; position:absolute; inset:0; opacity:.13; background-image:linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px, transparent 1px); background-size:56px 56px; mask-image:linear-gradient(90deg,black,transparent 90%); }
+    .hero-inner { position:relative; z-index:1; padding: 145px 0 95px; display:grid; grid-template-columns: 1.1fr .9fr; gap:55px; align-items:center; }
+    .eyebrow { display:inline-flex; align-items:center; gap:10px; text-transform:uppercase; letter-spacing:2px; color:var(--cyan); font-size:11px; font-weight:800; }
+    .eyebrow:before { content:""; width:25px; height:1px; background:var(--cyan); }
+    h1 { font-size: clamp(42px, 5.2vw, 66px); line-height:1.06; letter-spacing:-2.6px; margin:22px 0; max-width:650px; }
+    h1 span { color:var(--cyan); }
+    .hero-copy { max-width:550px; color:#bdc9dc; font-size:17px; line-height:1.8; }
+    .actions { display:flex; gap:14px; margin-top:34px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:15px 21px; border-radius:7px; font-size:13px; font-weight:750; transition:.2s; }
+    .btn-primary { background:var(--blue); color:white; box-shadow:0 10px 28px rgba(71,120,245,.25); }
+    .btn-primary:hover { transform:translateY(-2px); background:#3868e5; }
+    .btn-outline { border:1px solid rgba(255,255,255,.35); color:white; }
+    .btn-outline:hover { background:rgba(255,255,255,.08); }
+    .hero-visual { position:relative; min-height:360px; display:grid; place-items:center; }
+    .orbit { width:310px; height:310px; border:1px solid rgba(101,212,232,.3); border-radius:50%; position:relative; display:grid; place-items:center; }
+    .orbit:before,.orbit:after { content:""; position:absolute; border:1px solid rgba(101,212,232,.18); border-radius:50%; }
+    .orbit:before { inset:28px; } .orbit:after { inset:60px; }
+    .core { width:118px; height:118px; border-radius:28px; background:linear-gradient(145deg,#4b80ff,#2350bd); box-shadow:0 20px 65px rgba(40,92,220,.4); display:grid; place-items:center; font-size:47px; font-weight:900; color:white; transform:rotate(-8deg); }
+    .orbit-tag { position:absolute; background:#1b2e4c; border:1px solid rgba(255,255,255,.13); color:#e9f2ff; border-radius:8px; padding:12px 15px; font-size:12px; box-shadow:0 12px 30px rgba(0,0,0,.2); }
+    .tag-one { top:25px; right:-25px; } .tag-two { bottom:35px; left:-30px; } .tag-three { bottom:5px; right:15px; }
+    .trust-strip { border-bottom:1px solid var(--line); background:#fff; }
+    .trust-inner { min-height:104px; display:flex; align-items:center; justify-content:space-between; gap:25px; }
+    .trust-label { color:#8994a6; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; font-weight:800; }
+    .trust-item { color:#6d7a91; font-size:14px; font-weight:750; letter-spacing:.3px; }
+    section { padding:100px 0; }
+    .section-kicker { color:var(--blue); text-transform:uppercase; font-size:11px; font-weight:850; letter-spacing:1.8px; }
+    h2 { margin:14px 0 16px; font-size:clamp(31px,3.5vw,43px); line-height:1.15; letter-spacing:-1.5px; color:var(--navy); }
+    .section-lead { max-width:650px; color:var(--muted); line-height:1.8; font-size:16px; }
+    .intro-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:90px; align-items:center; }
+    .intro-note { border-left:3px solid var(--blue); padding:8px 0 8px 25px; color:#53627a; line-height:1.85; font-size:15px; }
+    .services { background:var(--pale); }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:45px; }
+    .section-head .section-lead { max-width:440px; }
+    .service-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .service-card { background:white; border:1px solid #e9edf5; border-radius:12px; padding:30px 27px; min-height:230px; transition:.2s; }
+    .service-card:hover { transform:translateY(-5px); box-shadow:0 18px 45px rgba(25,49,90,.08); }
+    .service-icon { width:46px; height:46px; display:grid; place-items:center; border-radius:11px; background:#edf3ff; color:var(--blue); font-size:21px; margin-bottom:23px; }
+    .service-card h3 { margin:0 0 12px; color:var(--navy); font-size:17px; }
+    .service-card p { color:var(--muted); font-size:14px; line-height:1.75; margin:0; }
+    .approach-grid { display:grid; grid-template-columns:1fr 1fr; gap:75px; align-items:center; }
+    .steps { display:grid; gap:23px; margin-top:30px; }
+    .step { display:grid; grid-template-columns:43px 1fr; gap:16px; }
+    .step-num { width:39px; height:39px; border-radius:50%; background:#edf3ff; color:var(--blue); display:grid; place-items:center; font-weight:850; font-size:13px; }
+    .step h3 { margin:2px 0 6px; color:var(--navy); font-size:16px; }
+    .step p { margin:0; color:var(--muted); font-size:14px; line-height:1.7; }
+    .quote-panel { background:linear-gradient(145deg,#14233d,#1c3960); color:white; border-radius:16px; padding:42px; position:relative; overflow:hidden; }
+    .quote-panel:after { content:"Σ"; position:absolute; right:5px; bottom:-85px; font-size:260px; color:rgba(255,255,255,.035); font-weight:900; }
+    .quote-panel .small { color:var(--cyan); text-transform:uppercase; font-size:10px; font-weight:800; letter-spacing:1.8px; }
+    .quote-panel h3 { font-size:28px; line-height:1.25; letter-spacing:-.8px; margin:17px 0; position:relative; z-index:1; }
+    .quote-panel p { color:#c1cde0; line-height:1.8; font-size:14px; position:relative; z-index:1; }
+    .industries { background:#f7f9fd; padding:70px 0; }
+    .industry-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .pill { padding:12px 17px; border:1px solid #dfe6f1; border-radius:100px; color:#43516a; background:white; font-size:13px; font-weight:650; }
+    .contact { background:var(--navy); color:white; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .contact h2 { color:white; }
+    .contact .section-lead { color:#b9c6d9; }
+    .contact-card { background:#fff; color:var(--ink); padding:32px; border-radius:12px; }
+    .contact-card h3 { margin:0 0 8px; color:var(--navy); font-size:20px; }
+    .contact-card p { color:var(--muted); font-size:14px; line-height:1.7; margin:0 0 22px; }
+    .contact-link { display:block; padding:14px 0; border-top:1px solid var(--line); font-size:14px; font-weight:700; color:var(--blue); }
+    footer { background:#0b1424; color:#8998ae; padding:24px 0; font-size:12px; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    @media (max-width:850px) {
+      .nav-links { gap:16px; } .hero-inner,.intro-grid,.approach-grid,.contact-grid { grid-template-columns:1fr; }
+      .hero { min-height:auto; } .hero-inner { padding-top:145px; gap:20px; } .hero-visual { min-height:300px; }
+      .intro-grid,.approach-grid,.contact-grid { gap:38px; } .service-grid { grid-template-columns:repeat(2,1fr); }
+      .section-head { display:block; } .section-head .section-lead { margin-top:15px; }
+    }
+    @media (max-width:600px) {
+      .container { width:min(100% - 36px,1140px); }
+      .nav { height:74px; } .nav-links a:not(.nav-cta) { display:none; }
+      .brand { font-size:16px; } .hero-inner { padding:125px 0 65px; }
+      h1 { letter-spacing:-1.8px; } .hero-copy { font-size:15px; }
+      .hero-visual { transform:scale(.85); margin:-15px 0; }
+      section { padding:72px 0; } .service-grid { grid-template-columns:1fr; }
+      .trust-inner { padding:24px 0; flex-wrap:wrap; justify-content:flex-start; }
+      .trust-label { width:100%; } .quote-panel { padding:30px; }
+      .footer-inner { flex-direction:column; align-items:flex-start; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="brand-mark">Σ</span><span>SIGMA HIRE <span style="font-weight:450;opacity:.72">LLC</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a class="nav-cta" href="#contact">Let's Connect&nbsp; ↗</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <div class="eyebrow">Technology talent. Human insight.</div>
+        <h1>Great teams start with the <span>right people.</span></h1>
+        <p class="hero-copy">Sigma Hire LLC helps organizations find and hire exceptional technology professionals. We bring a focused, people-first approach to connecting business goals with the talent that moves them forward.</p>
+        <div class="actions"><a class="btn btn-primary" href="#contact">Find Your Next Hire <span>↗</span></a><a class="btn btn-outline" href="#services">Explore Our Services</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit"><div class="core">Σ</div><div class="orbit-tag tag-one">Technology talent</div><div class="orbit-tag tag-two">People-first search</div><div class="orbit-tag tag-three">Better connections</div></div>
+      </div>
+    </div>
+  </section>
+  <div class="trust-strip"><div class="container trust-inner"><div class="trust-label">Focused expertise across</div><div class="trust-item">Software & Engineering</div><div class="trust-item">Cloud & Infrastructure</div><div class="trust-item">Data & Analytics</div><div class="trust-item">IT Leadership</div></div></div>
+
+  <section id="about">
+    <div class="container intro-grid">
+      <div><div class="section-kicker">Who we are</div><h2>Recruiting with clarity, purpose, and precision.</h2><p class="section-lead">The right hire is more than a résumé match. It is the intersection of capability, culture, ambition, and timing.</p></div>
+      <div class="intro-note">Sigma Hire LLC is a technology staffing firm built around thoughtful recruiting and meaningful relationships. We work to understand the role, the team, and the outcomes that matter—then bring qualified people into the conversation with care and urgency.</div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head"><div><div class="section-kicker">What we do</div><h2>Talent solutions for a changing tech landscape.</h2></div><p class="section-lead">From a critical individual contributor to a hard-to-find specialist, we help you build the capabilities your business needs.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">⌘</div><h3>IT & Technology Staffing</h3><p>Connect with skilled technology professionals across software, systems, infrastructure, and enterprise IT.</p></article>
+        <article class="service-card"><div class="service-icon">◇</div><h3>Direct-Hire Recruiting</h3><p>Find long-term talent aligned with your role requirements, team culture, and business objectives.</p></article>
+        <article class="service-card"><div class="service-icon">↗</div><h3>Contract & Project Talent</h3><p>Build flexibility into your workforce with professionals who can support projects and evolving priorities.</p></article>
+        <article class="service-card"><div class="service-icon">▦</div><h3>Cloud & Infrastructure</h3><p>Source talent across cloud platforms, DevOps, networking, cybersecurity, and IT operations.</p></article>
+        <article class="service-card"><div class="service-icon">⌁</div><h3>Data & Emerging Technology</h3><p>Identify specialists in data engineering, analytics, AI, automation, and modern technology stacks.</p></article>
+        <article class="service-card"><div class="service-icon">◎</div><h3>Technology Leadership</h3><p>Support strategic hiring for technical leads, managers, architects, and senior technology leaders.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="container approach-grid">
+      <div><div class="section-kicker">How we work</div><h2>A more considered path to the right match.</h2><p class="section-lead">Good recruiting starts with listening. Our process is designed to make every conversation purposeful and every introduction relevant.</p>
+        <div class="steps">
+          <div class="step"><div class="step-num">01</div><div><h3>Understand the need</h3><p>We learn about your team, goals, technical requirements, and what success looks like.</p></div></div>
+          <div class="step"><div class="step-num">02</div><div><h3>Find the right people</h3><p>We identify and engage professionals whose experience and interests align with the opportunity.</p></div></div>
+          <div class="step"><div class="step-num">03</div><div><h3>Connect with confidence</h3><p>We coordinate the process and help both sides move toward a well-informed decision.</p></div></div>
+        </div>
+      </div>
+      <aside class="quote-panel"><div class="small">The Sigma Hire standard</div><h3>Better hiring is built on better understanding.</h3><p>We believe lasting placements come from seeing the whole picture—not just matching keywords to a job description. Our goal is to create value for clients and candidates alike.</p></aside>
+    </div>
+  </section>
+
+  <section class="industries">
+    <div class="container"><div class="section-kicker">Areas of focus</div><h2>Technology roles. Real-world impact.</h2><div class="industry-row"><span class="pill">Software Development</span><span class="pill">DevOps & Cloud</span><span class="pill">Cybersecurity</span><span class="pill">Data Engineering</span><span class="pill">Business Analysis</span><span class="pill">IT Support</span><span class="pill">Infrastructure</span><span class="pill">Technical Leadership</span></div></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div><div class="section-kicker">Start a conversation</div><h2>Let's find the talent that takes you further.</h2><p class="section-lead">Whether you're building a team or considering your next opportunity, we'd like to hear what you're looking for.</p><div class="actions"><a class="btn btn-primary" href="mailto:sales@sigmahirellc.com?subject=Let's%20Connect%20with%20Sigma%20Hire">Email Sigma Hire ↗</a></div></div>
+      <div class="contact-card"><h3>Connect with Sigma Hire</h3><p>Tell us about your hiring needs or the kind of technology opportunity you're looking for. We'll take it from there.</p><a class="contact-link" href="mailto:sales@sigmahirellc.com">sales@sigmahirellc.com&nbsp; ↗</a><div class="contact-link" style="color:#53627a;line-height:1.7"><span style="display:block;color:#8994a6;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:5px">Business address</span>15904 E Thistle Dr<br>Fountain Hills, AZ 85268<br>United States</div></div>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-inner"><div>© <span id="year">2026</span> Sigma Hire LLC. All rights reserved.</div><div>Technology talent. Human insight.</div></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
